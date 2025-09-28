@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/harishrao17/auth-gateway/internal/models"
+	"github.com/uday-7062/auth-gateway/internal/models"
 )
 
 // AuthorizationEngine handles policy-based access control

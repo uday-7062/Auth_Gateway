@@ -1,4 +1,4 @@
-module github.com/harishrao17/auth-gateway
+module github.com/uday-7062/auth-gateway
 
 go 1.24.3
 

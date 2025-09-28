@@ -9,7 +9,7 @@ import (
 	"time"
 
 	"github.com/golang-jwt/jwt/v5"
-	"github.com/harishrao17/auth-gateway/internal/models"
+	"github.com/uday-7062/auth-gateway/internal/models"
 )
 
 // JWTManager handles JWT token operations

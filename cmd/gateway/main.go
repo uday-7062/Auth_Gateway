@@ -12,13 +12,13 @@ import (
 
 	"github.com/gorilla/handlers"
 	"github.com/gorilla/mux"
-	"github.com/harishrao17/auth-gateway/internal/auth"
-	"github.com/harishrao17/auth-gateway/internal/config"
-	authHandlers "github.com/harishrao17/auth-gateway/internal/handlers"
-	"github.com/harishrao17/auth-gateway/internal/middleware"
-	"github.com/harishrao17/auth-gateway/internal/models"
-	"github.com/harishrao17/auth-gateway/pkg/logger"
-	"github.com/harishrao17/auth-gateway/pkg/metrics"
+	"github.com/uday-7062/auth-gateway/internal/auth"
+	"github.com/uday-7062/auth-gateway/internal/config"
+	authHandlers "github.com/uday-7062/auth-gateway/internal/handlers"
+	"github.com/uday-7062/auth-gateway/internal/middleware"
+	"github.com/uday-7062/auth-gateway/internal/models"
+	"github.com/uday-7062/auth-gateway/pkg/logger"
+	"github.com/prometheus/client_golang/prometheus/promhttp"
 )
 
 // Application holds all application dependencies
@@ -151,7 +151,7 @@ func (app *Application) setupHTTPServer() {
 // setupMetricsServer configures the metrics server
 func (app *Application) setupMetricsServer() {
 	metricsRouter := mux.NewRouter()
-	metricsRouter.Handle(app.config.Metrics.Path, metrics.Handler())
+	metricsRouter.Handle(app.config.Metrics.Path, promhttp.Handler())
 
 	app.metricsServer = &http.Server{
 		Addr:    fmt.Sprintf(":%d", app.config.Metrics.Port),
