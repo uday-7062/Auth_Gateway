@@ -12,12 +12,12 @@ import (
 
 	"github.com/gorilla/handlers"
 	"github.com/gorilla/mux"
-	"github.com/uday-7062/auth-gateway/internal/auth"
-	"github.com/uday-7062/auth-gateway/internal/config"
-	authHandlers "github.com/uday-7062/auth-gateway/internal/handlers"
-	"github.com/uday-7062/auth-gateway/internal/middleware"
-	"github.com/uday-7062/auth-gateway/internal/models"
-	"github.com/uday-7062/auth-gateway/pkg/logger"
+	"github.com/uday-7062/Auth_Gateway/internal/auth"
+	"github.com/uday-7062/Auth_Gateway/internal/config"
+	authHandlers "github.com/uday-7062/Auth_Gateway/internal/handlers"
+	"github.com/uday-7062/Auth_Gateway/internal/middleware"
+	"github.com/uday-7062/Auth_Gateway/internal/models"
+	"github.com/uday-7062/Auth_Gateway/pkg/logger"
 	"github.com/prometheus/client_golang/prometheus/promhttp"
 )
 

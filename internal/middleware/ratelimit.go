@@ -9,8 +9,8 @@ import (
 
 	"golang.org/x/time/rate"
 
-	"github.com/uday-7062/auth-gateway/internal/models"
-	"github.com/uday-7062/auth-gateway/pkg/logger"
+	"github.com/uday-7062/Auth_Gateway/internal/models"
+	"github.com/uday-7062/Auth_Gateway/pkg/logger"
 )
 
 // RateLimiter handles rate limiting for requests

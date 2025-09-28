@@ -7,9 +7,9 @@ import (
 	"time"
 
 	"github.com/google/uuid"
-	"github.com/uday-7062/auth-gateway/internal/auth"
-	"github.com/uday-7062/auth-gateway/internal/models"
-	"github.com/uday-7062/auth-gateway/pkg/logger"
+	"github.com/uday-7062/Auth_Gateway/internal/auth"
+	"github.com/uday-7062/Auth_Gateway/internal/models"
+	"github.com/uday-7062/Auth_Gateway/pkg/logger"
 )
 
 // AuthHandler handles authentication requests
